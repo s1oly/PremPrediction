@@ -142,8 +142,8 @@ the season in progress and compares it, gameweek by gameweek, to our own probabi
 
 Two choices keep the comparison fair:
 - **Normalisation.** Each club is its own binary market, so the 20 YES prices don't sum
-  to 100% (≈97% early in 2026-27). Each day is renormalised to a proper distribution
-  before it's compared to the model's simulated title odds.
+  to 100% (≈97% early in 2026-27). A club with no trade on a given day keeps its last
+  price, and each day is renormalised to a proper distribution before it's compared to the model's simulated title odds.
 - **Alignment.** The model updates per gameweek; the market trades continuously. Each
   gameweek is matched to the date the round finished, and Kalshi is sampled at its last
   quote on or before that date — so both sides use only what they knew at the time.
@@ -155,20 +155,20 @@ Two choices keep the comparison fair:
 
 | GW | Arsenal (M / K) | Man City (M / K) | Liverpool (M / K) | Model leader | Kalshi leader |
 |---:|---|---|---|---|---|
-| 1 | 24% / 69% | 25% / — | 16% / — | Man City | Arsenal |
-| 2 | 45% / 64% | 41% / — | 5% / — | Arsenal | Arsenal |
-| 3 | 50% / 70% | 40% / — | 6% / — | Arsenal | Arsenal |
-| 4 | 53% / 84% | 44% / — | 2% / — | Arsenal | Arsenal |
-| 5 | 31% / 76% | 58% / — | 7% / — | Man City | Arsenal |
-| 6 | 28% / 85% | 69% / — | 1% / — | Man City | Arsenal |
-| 7 | 26% / 76% | 69% / — | 1% / — | Man City | Arsenal |
-| 8 | 44% / 85% | 50% / — | 3% / — | Man City | Arsenal |
-| 9 | 63% / 85% | 30% / — | 1% / — | Arsenal | Arsenal |
-| 10 | 73% / 88% | 16% / — | 3% / — | Arsenal | Arsenal |
-| 11 | 75% / 89% | 15% / — | 6% / — | Arsenal | Arsenal |
-| 12 | 74% / 91% | 15% / — | 6% / — | Arsenal | Arsenal |
-| 13 | 64% / 91% | 22% / — | 10% / — | Arsenal | Arsenal |
-| 14 | 64% / 88% | 23% / — | 7% / — | Arsenal | Arsenal |
+| 1 | 24% / 44% | 25% / 18% | 16% / 8% | Man City | Arsenal |
+| 2 | 45% / 42% | 41% / 19% | 5% / 4% | Arsenal | Arsenal |
+| 3 | 50% / 44% | 40% / 21% | 6% / 6% | Arsenal | Arsenal |
+| 4 | 53% / 48% | 44% / 27% | 2% / 3% | Arsenal | Arsenal |
+| 5 | 31% / 41% | 58% / 34% | 7% / 3% | Man City | Arsenal |
+| 6 | 28% / 54% | 69% / 20% | 1% / 4% | Man City | Arsenal |
+| 7 | 26% / 52% | 69% / 19% | 1% / 4% | Man City | Arsenal |
+| 8 | 44% / 60% | 50% / 15% | 3% / 4% | Man City | Arsenal |
+| 9 | 63% / 61% | 30% / 12% | 1% / 4% | Arsenal | Arsenal |
+| 10 | 73% / 67% | 16% / 6% | 3% / 5% | Arsenal | Arsenal |
+| 11 | 75% / 65% | 15% / 4% | 6% / 12% | Arsenal | Arsenal |
+| 12 | 74% / 67% | 15% / 4% | 6% / 11% | Arsenal | Arsenal |
+| 13 | 64% / 61% | 22% / 9% | 10% / 12% | Arsenal | Arsenal |
+| 14 | 64% / 66% | 23% / 10% | 7% / 6% | Arsenal | Arsenal |
 <!-- KALSHI_TABLE:END -->
 
 > This table regenerates every gameweek (`update.py`), as do the animation above and
@@ -188,7 +188,7 @@ for. In February 2023 the Premier League charged City with **115 alleged breache
 financial rules (2009–2018); in September 2026 an independent commission **reportedly found
 the club in breach on 114 of the 115 charges** — no sanction set, an appeal expected, but
 the market is pricing the risk of a **points deduction**. So Kalshi kept City suppressed
-(~13–37%) even while City were winning on the pitch, and by GW9 — as Arsenal's lead held
+(~12–34%) even while City were winning on the pitch, and by GW9 — as Arsenal's lead held
 and City dropped points — the model reconverged on Arsenal.
 
 This is exactly the model's boundary. It's a strong read of on-pitch information, but a

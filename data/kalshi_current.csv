@@ -1,99 +1,281 @@
 gameweek,teamName,kalshi_prob
-1,Hull,0.013333
-1,Bournemouth,0.013333
-1,Brighton,0.013333
-1,Newcastle,0.013333
-1,Arsenal,0.693333
-1,Chelsea,0.16
-1,Aston Villa,0.013333
-1,Everton,0.013333
-1,Brentford,0.013333
-1,Tottenham,0.04
-1,Crystal Palace,0.013333
-2,Hull,0.0125
-2,Brighton,0.0125
-2,Newcastle,0.0125
-2,Arsenal,0.6375
-2,Chelsea,0.2375
-2,Aston Villa,0.0125
-2,Everton,0.0125
-2,Brentford,0.0125
-2,Tottenham,0.025
-2,Nott'm Forest,0.0125
-2,Leeds,0.0125
-3,Hull,0.013699
-3,Coventry,0.013699
-3,Arsenal,0.69863
-3,Chelsea,0.205479
-3,Aston Villa,0.013699
-3,Brentford,0.013699
-3,Tottenham,0.013699
-3,Leeds,0.013699
-3,Crystal Palace,0.013699
-4,Hull,0.014706
-4,Brighton,0.014706
-4,Arsenal,0.838235
-4,Chelsea,0.117647
-4,Tottenham,0.014706
-5,Hull,0.015873
-5,Bournemouth,0.015873
-5,Brighton,0.047619
-5,Newcastle,0.015873
-5,Arsenal,0.761905
-5,Chelsea,0.079365
-5,Aston Villa,0.015873
-5,Brentford,0.015873
-5,Tottenham,0.015873
-5,Leeds,0.015873
-6,Brighton,0.055556
-6,Arsenal,0.847222
-6,Chelsea,0.083333
-6,Brentford,0.013889
-7,Brighton,0.075949
-7,Arsenal,0.759494
-7,Chelsea,0.088608
-7,Aston Villa,0.012658
-7,Everton,0.012658
-7,Nott'm Forest,0.012658
-7,Fulham,0.012658
-7,Leeds,0.012658
-7,Crystal Palace,0.012658
-8,Brighton,0.063291
-8,Arsenal,0.848101
-8,Chelsea,0.037975
-8,Aston Villa,0.012658
-8,Everton,0.012658
-8,Brentford,0.012658
-8,Tottenham,0.012658
-9,Brighton,0.107143
-9,Arsenal,0.845238
-9,Chelsea,0.035714
-9,Tottenham,0.011905
-10,Brighton,0.068182
-10,Arsenal,0.875
-10,Chelsea,0.045455
-10,Tottenham,0.011364
-11,Hull,0.012048
-11,Bournemouth,0.012048
-11,Brighton,0.048193
-11,Arsenal,0.891566
-11,Chelsea,0.012048
-11,Tottenham,0.012048
-11,Leeds,0.012048
-12,Bournemouth,0.012346
-12,Brighton,0.049383
-12,Arsenal,0.91358
-12,Brentford,0.012346
-12,Leeds,0.012346
-13,Bournemouth,0.013158
-13,Brighton,0.052632
-13,Arsenal,0.907895
-13,Chelsea,0.013158
-13,Tottenham,0.013158
-14,Hull,0.011765
-14,Bournemouth,0.011765
-14,Brighton,0.047059
-14,Arsenal,0.882353
-14,Chelsea,0.023529
-14,Brentford,0.011765
-14,Tottenham,0.011765
+1,Liverpool,0.084746
+1,Arsenal,0.440678
+1,Sunderland,0.008475
+1,Tottenham,0.025424
+1,Man United,0.050847
+1,Chelsea,0.101695
+1,Man City,0.177966
+1,Bournemouth,0.008475
+1,Aston Villa,0.008475
+1,Newcastle,0.008475
+1,Crystal Palace,0.008475
+1,Leeds,0.008475
+1,Coventry,0.008475
+1,Nott'm Forest,0.008475
+1,Everton,0.008475
+1,Brentford,0.008475
+1,Brighton,0.008475
+1,Hull,0.008475
+1,Fulham,0.008475
+1,Ipswich,0.008475
+2,Liverpool,0.041667
+2,Arsenal,0.425
+2,Sunderland,0.008333
+2,Tottenham,0.016667
+2,Man United,0.05
+2,Chelsea,0.158333
+2,Man City,0.191667
+2,Bournemouth,0.008333
+2,Aston Villa,0.008333
+2,Newcastle,0.008333
+2,Crystal Palace,0.008333
+2,Leeds,0.008333
+2,Coventry,0.008333
+2,Nott'm Forest,0.008333
+2,Everton,0.008333
+2,Brentford,0.008333
+2,Brighton,0.008333
+2,Hull,0.008333
+2,Fulham,0.008333
+2,Ipswich,0.008333
+3,Liverpool,0.059829
+3,Arsenal,0.435897
+3,Sunderland,0.008547
+3,Tottenham,0.008547
+3,Man United,0.042735
+3,Chelsea,0.128205
+3,Man City,0.205128
+3,Bournemouth,0.008547
+3,Aston Villa,0.008547
+3,Newcastle,0.008547
+3,Crystal Palace,0.008547
+3,Leeds,0.008547
+3,Coventry,0.008547
+3,Nott'm Forest,0.008547
+3,Everton,0.008547
+3,Brentford,0.008547
+3,Brighton,0.008547
+3,Hull,0.008547
+3,Fulham,0.008547
+3,Ipswich,0.008547
+4,Liverpool,0.033898
+4,Arsenal,0.483051
+4,Sunderland,0.008475
+4,Tottenham,0.008475
+4,Man United,0.016949
+4,Chelsea,0.067797
+4,Man City,0.271186
+4,Bournemouth,0.008475
+4,Aston Villa,0.008475
+4,Newcastle,0.008475
+4,Crystal Palace,0.008475
+4,Leeds,0.008475
+4,Coventry,0.008475
+4,Nott'm Forest,0.008475
+4,Everton,0.008475
+4,Brentford,0.008475
+4,Brighton,0.008475
+4,Hull,0.008475
+4,Fulham,0.008475
+4,Ipswich,0.008475
+5,Liverpool,0.034483
+5,Arsenal,0.413793
+5,Sunderland,0.008621
+5,Tottenham,0.008621
+5,Man United,0.017241
+5,Chelsea,0.043103
+5,Man City,0.344828
+5,Bournemouth,0.008621
+5,Aston Villa,0.008621
+5,Newcastle,0.008621
+5,Crystal Palace,0.008621
+5,Leeds,0.008621
+5,Coventry,0.008621
+5,Nott'm Forest,0.008621
+5,Everton,0.008621
+5,Brentford,0.008621
+5,Brighton,0.025862
+5,Hull,0.008621
+5,Fulham,0.008621
+5,Ipswich,0.008621
+6,Liverpool,0.035714
+6,Arsenal,0.544643
+6,Sunderland,0.008929
+6,Tottenham,0.008929
+6,Man United,0.008929
+6,Chelsea,0.053571
+6,Man City,0.196429
+6,Bournemouth,0.008929
+6,Aston Villa,0.008929
+6,Newcastle,0.008929
+6,Crystal Palace,0.008929
+6,Leeds,0.008929
+6,Coventry,0.008929
+6,Nott'm Forest,0.008929
+6,Everton,0.008929
+6,Brentford,0.008929
+6,Brighton,0.035714
+6,Hull,0.008929
+6,Fulham,0.008929
+6,Ipswich,0.008929
+7,Liverpool,0.043478
+7,Arsenal,0.521739
+7,Sunderland,0.008696
+7,Tottenham,0.008696
+7,Man United,0.008696
+7,Chelsea,0.06087
+7,Man City,0.191304
+7,Bournemouth,0.008696
+7,Aston Villa,0.008696
+7,Newcastle,0.008696
+7,Crystal Palace,0.008696
+7,Leeds,0.008696
+7,Coventry,0.008696
+7,Nott'm Forest,0.008696
+7,Everton,0.008696
+7,Brentford,0.008696
+7,Brighton,0.052174
+7,Hull,0.008696
+7,Fulham,0.008696
+7,Ipswich,0.008696
+8,Liverpool,0.044643
+8,Arsenal,0.598214
+8,Sunderland,0.008929
+8,Tottenham,0.008929
+8,Man United,0.008929
+8,Chelsea,0.026786
+8,Man City,0.151786
+8,Bournemouth,0.008929
+8,Aston Villa,0.008929
+8,Newcastle,0.008929
+8,Crystal Palace,0.008929
+8,Leeds,0.008929
+8,Coventry,0.008929
+8,Nott'm Forest,0.008929
+8,Everton,0.008929
+8,Brentford,0.008929
+8,Brighton,0.044643
+8,Hull,0.008929
+8,Fulham,0.008929
+8,Ipswich,0.008929
+9,Liverpool,0.042735
+9,Arsenal,0.606838
+9,Sunderland,0.008547
+9,Tottenham,0.008547
+9,Man United,0.008547
+9,Chelsea,0.025641
+9,Man City,0.119658
+9,Bournemouth,0.008547
+9,Aston Villa,0.008547
+9,Newcastle,0.008547
+9,Crystal Palace,0.008547
+9,Leeds,0.008547
+9,Coventry,0.008547
+9,Nott'm Forest,0.008547
+9,Everton,0.008547
+9,Brentford,0.008547
+9,Brighton,0.076923
+9,Hull,0.008547
+9,Fulham,0.008547
+9,Ipswich,0.008547
+10,Liverpool,0.052174
+10,Arsenal,0.669565
+10,Sunderland,0.008696
+10,Tottenham,0.008696
+10,Man United,0.008696
+10,Chelsea,0.034783
+10,Man City,0.06087
+10,Bournemouth,0.008696
+10,Aston Villa,0.008696
+10,Newcastle,0.008696
+10,Crystal Palace,0.008696
+10,Leeds,0.008696
+10,Coventry,0.008696
+10,Nott'm Forest,0.008696
+10,Everton,0.008696
+10,Brentford,0.008696
+10,Brighton,0.052174
+10,Hull,0.008696
+10,Fulham,0.008696
+10,Ipswich,0.008696
+11,Liverpool,0.115044
+11,Arsenal,0.654867
+11,Sunderland,0.00885
+11,Tottenham,0.00885
+11,Man United,0.017699
+11,Chelsea,0.00885
+11,Man City,0.044248
+11,Bournemouth,0.00885
+11,Aston Villa,0.00885
+11,Newcastle,0.00885
+11,Crystal Palace,0.00885
+11,Leeds,0.00885
+11,Coventry,0.00885
+11,Nott'm Forest,0.00885
+11,Everton,0.00885
+11,Brentford,0.00885
+11,Brighton,0.035398
+11,Hull,0.00885
+11,Fulham,0.00885
+11,Ipswich,0.00885
+12,Liverpool,0.109091
+12,Arsenal,0.672727
+12,Sunderland,0.009091
+12,Tottenham,0.009091
+12,Man United,0.009091
+12,Chelsea,0.009091
+12,Man City,0.036364
+12,Bournemouth,0.009091
+12,Aston Villa,0.009091
+12,Newcastle,0.009091
+12,Crystal Palace,0.009091
+12,Leeds,0.009091
+12,Coventry,0.009091
+12,Nott'm Forest,0.009091
+12,Everton,0.009091
+12,Brentford,0.009091
+12,Brighton,0.036364
+12,Hull,0.009091
+12,Fulham,0.009091
+12,Ipswich,0.009091
+13,Liverpool,0.123894
+13,Arsenal,0.610619
+13,Sunderland,0.00885
+13,Tottenham,0.00885
+13,Man United,0.00885
+13,Chelsea,0.00885
+13,Man City,0.088496
+13,Bournemouth,0.00885
+13,Aston Villa,0.00885
+13,Newcastle,0.00885
+13,Crystal Palace,0.00885
+13,Leeds,0.00885
+13,Coventry,0.00885
+13,Nott'm Forest,0.00885
+13,Everton,0.00885
+13,Brentford,0.00885
+13,Brighton,0.035398
+13,Hull,0.00885
+13,Fulham,0.00885
+13,Ipswich,0.00885
+14,Liverpool,0.061404
+14,Arsenal,0.657895
+14,Sunderland,0.008772
+14,Tottenham,0.008772
+14,Man United,0.008772
+14,Chelsea,0.017544
+14,Man City,0.096491
+14,Bournemouth,0.008772
+14,Aston Villa,0.008772
+14,Newcastle,0.008772
+14,Crystal Palace,0.008772
+14,Leeds,0.008772
+14,Coventry,0.008772
+14,Nott'm Forest,0.008772
+14,Everton,0.008772
+14,Brentford,0.008772
+14,Brighton,0.035088
+14,Hull,0.008772
+14,Fulham,0.008772
+14,Ipswich,0.008772

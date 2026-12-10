@@ -10,8 +10,8 @@ Two honesty choices:
 
 * **Normalisation.** The 20 clubs are separate YES markets, so their prices do NOT sum
   to 100% (there is a small over/under-round — ~97% early in 2026-27). Before comparing
-  to the model's softmax, each day's prices are divided by their sum so both sides are
-  proper distributions over the 20 teams.
+  to the model's probabilities, each day's prices are divided by their sum so both
+  sides are proper distributions. A club with no trade that day keeps its last price.
 * **Alignment.** The model emits a probability per *gameweek*; Kalshi trades by *date*.
   A gameweek is matched to the date by which every club has played that many games (the
   end of the round), and Kalshi is sampled at the last quote on or before that date — so
@@ -24,6 +24,7 @@ series, so this comparison is for the *in-progress* season only.
 import datetime as dt
 import json
 import time
+import urllib.error
 import urllib.request
 
 import pandas as pd
@@ -50,10 +51,17 @@ def event_ticker(start_year: int) -> str:
     return f"{SERIES}-{(start_year + 1) % 100:02d}"
 
 
-def _get(url: str) -> dict:
+def _get(url: str, retries: int = 5) -> dict:
+    """GET a JSON document, backing off and retrying when rate-limited (HTTP 429)."""
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=25) as r:
-        return json.load(r)
+    for attempt in range(retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=25) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == retries:
+                raise
+            time.sleep(2 ** attempt)  # 1, 2, 4, 8, 16 seconds
 
 
 def fetch_kalshi_daily(start_year: int | None = None) -> dict[str, dict[str, float]]:
@@ -76,11 +84,9 @@ def fetch_kalshi_daily(start_year: int | None = None) -> dict[str, dict[str, flo
         team = CODE_TO_FDCUK.get(code, mk.get("yes_sub_title", code))
         url = (f"{KALSHI_API}/series/{SERIES}/markets/{mk['ticker']}/candlesticks"
                f"?start_ts={start}&end_ts={end}&period_interval=1440")
-        try:
-            candles = _get(url).get("candlesticks", [])
-        except Exception as e:
-            print(f"  Kalshi {mk['ticker']}: candlesticks failed ({e})")
-            candles = []
+        # Let a failure propagate: renormalising without a club would inflate every
+        # other club's probability. update.py then keeps the previous cache.
+        candles = _get(url).get("candlesticks", [])
         for x in candles:
             ts = x.get("end_period_ts")
             pr = x.get("price", {})
@@ -90,11 +96,22 @@ def fetch_kalshi_daily(start_year: int | None = None) -> dict[str, dict[str, flo
                 raw.setdefault(d, {})[team] = float(v)
         time.sleep(0.12)  # be polite
 
+    return _carry_forward_and_normalise(raw)
+
+
+def _carry_forward_and_normalise(raw: dict[str, dict[str, float]]) -> dict[str, dict[str, float]]:
+    """
+    A club with no trade on a day keeps its last traded price; each day is then
+    rescaled to sum to 1. Without this, quiet long-shots would drop out of the
+    total and inflate everyone else.
+    """
     norm: dict[str, dict[str, float]] = {}
-    for d, probs in raw.items():
-        tot = sum(probs.values())
+    last: dict[str, float] = {}  # team -> most recent traded price
+    for d in sorted(raw):
+        last.update(raw[d])
+        tot = sum(last.values())
         if tot > 0:
-            norm[d] = {t: v / tot for t, v in probs.items()}
+            norm[d] = {t: v / tot for t, v in last.items()}
     return norm
 
 
