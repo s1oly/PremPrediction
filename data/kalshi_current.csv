@@ -1,99 +1,99 @@
 gameweek,teamName,kalshi_prob
-1,Liverpool,0.089286
-1,Tottenham,0.026786
-1,Man City,0.1875
-1,Crystal Palace,0.008929
-1,Arsenal,0.464286
-1,Brighton,0.008929
-1,Newcastle,0.008929
-1,Chelsea,0.107143
-1,Bournemouth,0.008929
-1,Everton,0.008929
-1,Brentford,0.008929
-1,Man United,0.053571
-1,Hull,0.008929
-1,Aston Villa,0.008929
-2,Liverpool,0.043478
-2,Tottenham,0.017391
-2,Man City,0.2
-2,Arsenal,0.443478
-2,Brighton,0.008696
-2,Newcastle,0.008696
-2,Chelsea,0.165217
-2,Nott'm Forest,0.008696
-2,Leeds,0.008696
-2,Everton,0.008696
-2,Sunderland,0.008696
-2,Brentford,0.008696
-2,Man United,0.052174
-2,Hull,0.008696
-2,Aston Villa,0.008696
-3,Liverpool,0.06422
-3,Tottenham,0.009174
-3,Man City,0.220183
-3,Crystal Palace,0.009174
-3,Arsenal,0.46789
-3,Chelsea,0.137615
-3,Leeds,0.009174
-3,Brentford,0.009174
-3,Man United,0.045872
-3,Hull,0.009174
-3,Aston Villa,0.009174
-3,Coventry,0.009174
-4,Liverpool,0.037736
-4,Tottenham,0.009434
-4,Man City,0.301887
-4,Arsenal,0.537736
-4,Brighton,0.009434
-4,Chelsea,0.075472
-4,Man United,0.018868
-4,Hull,0.009434
-5,Liverpool,0.036697
-5,Tottenham,0.009174
-5,Man City,0.366972
-5,Arsenal,0.440367
-5,Brighton,0.027523
-5,Newcastle,0.009174
-5,Chelsea,0.045872
-5,Bournemouth,0.009174
-5,Leeds,0.009174
-5,Brentford,0.009174
-5,Man United,0.018349
-5,Hull,0.009174
-5,Aston Villa,0.009174
-6,Liverpool,0.040404
-6,Man City,0.222222
-6,Arsenal,0.616162
-6,Brighton,0.040404
-6,Chelsea,0.060606
-6,Brentford,0.010101
-6,Man United,0.010101
-7,Liverpool,0.046729
-7,Man City,0.205607
-7,Crystal Palace,0.009346
-7,Arsenal,0.560748
-7,Brighton,0.056075
-7,Chelsea,0.065421
-7,Nott'm Forest,0.009346
-7,Leeds,0.009346
-7,Everton,0.009346
-7,Man United,0.009346
-7,Aston Villa,0.009346
-7,Fulham,0.009346
-8,Liverpool,0.04902
-8,Tottenham,0.009804
-8,Man City,0.166667
-8,Arsenal,0.656863
-8,Brighton,0.04902
-8,Chelsea,0.029412
-8,Everton,0.009804
-8,Brentford,0.009804
-8,Man United,0.009804
-8,Aston Villa,0.009804
-9,Liverpool,0.048077
-9,Tottenham,0.009615
-9,Man City,0.134615
-9,Arsenal,0.682692
-9,Brighton,0.086538
-9,Chelsea,0.028846
-9,Man United,0.009615
+1,Hull,0.013333
+1,Bournemouth,0.013333
+1,Brighton,0.013333
+1,Newcastle,0.013333
+1,Arsenal,0.693333
+1,Chelsea,0.16
+1,Aston Villa,0.013333
+1,Everton,0.013333
+1,Brentford,0.013333
+1,Tottenham,0.04
+1,Crystal Palace,0.013333
+2,Hull,0.0125
+2,Brighton,0.0125
+2,Newcastle,0.0125
+2,Arsenal,0.6375
+2,Chelsea,0.2375
+2,Aston Villa,0.0125
+2,Everton,0.0125
+2,Brentford,0.0125
+2,Tottenham,0.025
+2,Nott'm Forest,0.0125
+2,Leeds,0.0125
+3,Hull,0.013699
+3,Coventry,0.013699
+3,Arsenal,0.69863
+3,Chelsea,0.205479
+3,Aston Villa,0.013699
+3,Brentford,0.013699
+3,Tottenham,0.013699
+3,Leeds,0.013699
+3,Crystal Palace,0.013699
+4,Hull,0.014706
+4,Brighton,0.014706
+4,Arsenal,0.838235
+4,Chelsea,0.117647
+4,Tottenham,0.014706
+5,Hull,0.015873
+5,Bournemouth,0.015873
+5,Brighton,0.047619
+5,Newcastle,0.015873
+5,Arsenal,0.761905
+5,Chelsea,0.079365
+5,Aston Villa,0.015873
+5,Brentford,0.015873
+5,Tottenham,0.015873
+5,Leeds,0.015873
+6,Brighton,0.055556
+6,Arsenal,0.847222
+6,Chelsea,0.083333
+6,Brentford,0.013889
+7,Brighton,0.075949
+7,Arsenal,0.759494
+7,Chelsea,0.088608
+7,Aston Villa,0.012658
+7,Everton,0.012658
+7,Nott'm Forest,0.012658
+7,Fulham,0.012658
+7,Leeds,0.012658
+7,Crystal Palace,0.012658
+8,Brighton,0.063291
+8,Arsenal,0.848101
+8,Chelsea,0.037975
+8,Aston Villa,0.012658
+8,Everton,0.012658
+8,Brentford,0.012658
+8,Tottenham,0.012658
+9,Brighton,0.107143
+9,Arsenal,0.845238
+9,Chelsea,0.035714
+9,Tottenham,0.011905
+10,Brighton,0.068182
+10,Arsenal,0.875
+10,Chelsea,0.045455
+10,Tottenham,0.011364
+11,Hull,0.012048
+11,Bournemouth,0.012048
+11,Brighton,0.048193
+11,Arsenal,0.891566
+11,Chelsea,0.012048
+11,Tottenham,0.012048
+11,Leeds,0.012048
+12,Bournemouth,0.012346
+12,Brighton,0.049383
+12,Arsenal,0.91358
+12,Brentford,0.012346
+12,Leeds,0.012346
+13,Bournemouth,0.013158
+13,Brighton,0.052632
+13,Arsenal,0.907895
+13,Chelsea,0.013158
+13,Tottenham,0.013158
+14,Hull,0.011765
+14,Bournemouth,0.011765
+14,Brighton,0.047059
+14,Arsenal,0.882353
+14,Chelsea,0.023529
+14,Brentford,0.011765
+14,Tottenham,0.011765

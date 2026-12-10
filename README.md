@@ -155,20 +155,20 @@ Two choices keep the comparison fair:
 
 | GW | Arsenal (M / K) | Man City (M / K) | Liverpool (M / K) | Model leader | Kalshi leader |
 |---:|---|---|---|---|---|
-| 1 | 24% / 46% | 25% / 19% | 17% / 9% | Man City | Arsenal |
-| 2 | 44% / 44% | 42% / 20% | 5% / 4% | Arsenal | Arsenal |
-| 3 | 49% / 47% | 41% / 22% | 7% / 6% | Arsenal | Arsenal |
-| 4 | 53% / 54% | 44% / 30% | 2% / 4% | Arsenal | Arsenal |
-| 5 | 31% / 44% | 58% / 37% | 7% / 4% | Man City | Arsenal |
-| 6 | 27% / 62% | 69% / 22% | 1% / 4% | Man City | Arsenal |
-| 7 | 27% / 56% | 68% / 21% | 1% / 5% | Man City | Arsenal |
-| 8 | 45% / 66% | 50% / 17% | 3% / 5% | Man City | Arsenal |
-| 9 | 63% / 68% | 30% / 13% | 1% / 5% | Arsenal | Arsenal |
-| 10 | 72% / — | 16% / — | 3% / — | Arsenal | — |
-| 11 | 75% / — | 14% / — | 6% / — | Arsenal | — |
-| 12 | 75% / — | 15% / — | 6% / — | Arsenal | — |
-| 13 | 64% / — | 22% / — | 10% / — | Arsenal | — |
-| 14 | 64% / — | 23% / — | 7% / — | Arsenal | — |
+| 1 | 24% / 69% | 25% / — | 16% / — | Man City | Arsenal |
+| 2 | 45% / 64% | 41% / — | 5% / — | Arsenal | Arsenal |
+| 3 | 50% / 70% | 40% / — | 6% / — | Arsenal | Arsenal |
+| 4 | 53% / 84% | 44% / — | 2% / — | Arsenal | Arsenal |
+| 5 | 31% / 76% | 58% / — | 7% / — | Man City | Arsenal |
+| 6 | 28% / 85% | 69% / — | 1% / — | Man City | Arsenal |
+| 7 | 26% / 76% | 69% / — | 1% / — | Man City | Arsenal |
+| 8 | 44% / 85% | 50% / — | 3% / — | Man City | Arsenal |
+| 9 | 63% / 85% | 30% / — | 1% / — | Arsenal | Arsenal |
+| 10 | 73% / 88% | 16% / — | 3% / — | Arsenal | Arsenal |
+| 11 | 75% / 89% | 15% / — | 6% / — | Arsenal | Arsenal |
+| 12 | 74% / 91% | 15% / — | 6% / — | Arsenal | Arsenal |
+| 13 | 64% / 91% | 22% / — | 10% / — | Arsenal | Arsenal |
+| 14 | 64% / 88% | 23% / — | 7% / — | Arsenal | Arsenal |
 <!-- KALSHI_TABLE:END -->
 
 > This table regenerates every gameweek (`update.py`), as do the animation above and
